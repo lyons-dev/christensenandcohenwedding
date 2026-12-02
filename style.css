@@ -1,0 +1,51 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+header{
+    text-align: center;
+    background-color: orange;
+    color: white;
+    padding: 10px;
+}
+h1{
+    margin: 0;
+}
+body{
+    margin: 0;
+}
+nav{
+    text-align: center;
+    padding: 15px;
+}
+a{
+    background-color: orangered;
+    font-size: 20px;
+    border: 1px solid red;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+a:hover{
+    background-color: yellow;
+    color: black;
+    cursor: pointer;
+}
+div{
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid darkgreen;
+    border-radius: 10px;
+    background-color: greenyellow;
+}
+footer{
+    text-align: center;
+}
+th,td{
+    border: 1px solid black;
+    padding: 5px;
+}
+table{
+    border-collapse: collapse;
+}
