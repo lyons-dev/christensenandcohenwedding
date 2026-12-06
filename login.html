@@ -2,6 +2,20 @@
 
 <html>
     <head>
+        <script>
+            function pictureCycle() {
+                welcome = document.getElementById('login')
+                if (welcome.innerHTML.includes('selfie')) {
+                    welcome.innerHTML = '<img src = "branch.jpg" width="500px">'
+                }
+                else if (welcome.innerHTML.includes('branch')) {
+                    welcome.innerHTML = '<img src = "armyball.jpg" width="500px">'
+                }
+                else {
+                    welcome.innerHTML = '<img src = "selfie.jpg" width="500px">'
+                }
+            }
+        </script>
         <title>Login</title>
         <link rel="stylesheet" href="weddingStyle.css"></head>
     <body>
@@ -17,7 +31,8 @@
                     <input type="submit" value="Login">
                 </form>
             </div>
-        <div class = "info" style="background-color: maroon; border: 2px solid deeppink;">
+        <div id = "login" class = "info" onmouseenter="pictureCycle()"
+        style="background-color: maroon; border: 2px solid deeppink;">
             <img src = "selfie.jpg" width = "500px">
         </div>
 </body>
