@@ -22,7 +22,6 @@ header{
     background-color: green;
     position: absolute;
     left: 60%;
-    /* margin-bottom: 50px; */
 }
 #lefty{
     float: left;
@@ -33,19 +32,12 @@ header{
 
 .hob{
     width: 45%;
-    /* text-align: center; */
     padding-top: 2px;
-    /* width: 32%; */
-    /* margin: 1%; */
     margin-top: 5%;
 }
 .hover{
     padding-top: 10px;
-    /* width: 32%; */
     margin: 5px 6px;
-    /* float: left; */
-    /* height: 55; */
-    /* text-align: center; */
 }
 #whitespace {
     color: white;
@@ -60,7 +52,6 @@ header{
 #side {
     float: right;
     width: 70%;
-    /* margin-bottom: 3%; */
 }
 
 #about {
@@ -84,35 +75,24 @@ h2 {
 h1{
     margin: 0;
 }
-/* body{
-    margin: 0;
-} */
 nav{
     text-align: center;
     padding: 15px;
 }
 a{
-    /* background-color: orange; */
     font-size: 20px;
-    /* border: 1px solid orangered; */
     padding: 7px;
     border-radius: 5px;
     color: orange;
 }
 a:hover{
-    /* background-color: orangered; */
     color: orangered;
     cursor: pointer;
 }
 div{
-    /* width: 80%; */
-    /* margin: auto; */
-    /* padding: 20px; */
     border: 1px solid maroon;
     border-radius: 10px;
     background-color: deeppink;
-    /*  rgb(255, 99, 164) - pink */
-    /* margin-bottom: 3%; */
 }
 footer{
     text-align: center;
