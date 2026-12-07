@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html>
     <head>
         <title>Registry</title>
@@ -14,22 +13,20 @@
             <a href="registry.html">Registry</a>
             <a href="faqs.html">FAQs</a>
         </nav>
-
         <div class = "info" style="background-color: olivedrab;">
                 If you are planning to, please take a look at the registry list and if you want, please select one.<br>
-
                 If there is no checkbox, someone has already selected it!
-
-                <form>
-                    China<input type="checkbox" id = "china"><br>
-                    Silverware <input type="checkbox" id = "silverware"><br>
-                    Dining Room Table <input type="checkbox" id = "table"><br>
-                    Lamp <input type="checkbox" id = "lamp"><br>
-                    Caserolle Pot <input type="checkbox" id = "pot"><br>
-                    Camera <input type="checkbox" id = "camera"><br>
-                    Money <input type="checkbox"><br>
-                    <input type="submit" value = "Register">
+                <form id="registry-form">
+                    China<input type="checkbox" id="china" name="registry-item" value="China"><br>
+                    Silverware <input type="checkbox" id="silverware" name="registry-item" value="Silverware"><br>
+                    Dining Room Table <input type="checkbox" id="table" name="registry-item" value="Dining Room Table"><br>
+                    Lamp <input type="checkbox" id="lamp" name="registry-item" value="Lamp"><br>
+                    Casserole Pot <input type="checkbox" id="pot" name="registry-item" value="Casserole Pot"><br>
+                    Camera <input type="checkbox" id="camera" name="registry-item" value="Camera"><br>
+                    Money <input type="checkbox" id="money" name="registry-item" value="Money"><br>
+                    <input type="submit" value="Register">
                 </form>
+                <p id="registry-status" role="status" aria-live="polite"></p>
         </div>
         <span style="position: absolute; left: 0%;">
             <svg height ="200" width="300">
@@ -43,8 +40,6 @@
                 style="fill:deeppink;stroke:green;stroke-width:3;" />
             </svg>
         </span>
-    
-    
-</body>
-
+        <script src="registry.js"></script>
+    </body>
 </html>
