@@ -10,6 +10,7 @@ npm install express
 first name: Gillian
 last name: Lyons
 side: bride
+(for RSVP, will have a plus one attending)
 
 2. Start the server:
 node server.js
