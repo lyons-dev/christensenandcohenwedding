@@ -25,9 +25,13 @@
         <div class = "info" style=" background-color:chocolate; margin-top: 3%; margin-bottom: 3%;">
                 Welcome to the Christensen & Cohen wedding website!<br>
                 Please log in:<br>
-                <form>
-                    <input type = "text" placeholder="First Name"> <input type = "text" placeholder="Last Name"><br>
-                    Bride <input type = "radio" name = "bridegroom" checked> Groom  <input type = "radio" name = "bridegroom"><br>
+                <form action="/login" method="POST">
+                    <input type="text" name="firstName" placeholder="First Name" required>
+                    <input type="text" name="lastName" placeholder="Last Name" required><br>
+
+                    Bride <input type="radio" name="bridegroom" value="bride" checked>
+                    Groom <input type="radio" name="bridegroom" value="groom"><br>
+
                     <input type="submit" value="Login">
                 </form>
             </div>
