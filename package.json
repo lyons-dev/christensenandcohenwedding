@@ -1,0 +1,27 @@
+{
+  "name": "weddingproject",
+  "version": "1.0.0",
+  "description": "A wedding management website built with Node.js, Express, and MongoDB.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lyons-dev/weddingProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lyons-dev/weddingProject/issues"
+  },
+  "homepage": "https://github.com/lyons-dev/weddingProject#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongodb": "^7.10.0"
+  }
+}

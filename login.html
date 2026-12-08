@@ -26,11 +26,17 @@
                 Welcome to the Christensen & Cohen wedding website!<br>
                 Please log in:<br>
                 <form action="/login" method="POST">
-                    <input type="text" name="firstName" placeholder="First Name" required>
-                    <input type="text" name="lastName" placeholder="Last Name" required><br>
+                    <input type="text" name="firstName"
+                        placeholder="First Name" required>
 
-                    Bride <input type="radio" name="bridegroom" value="bride" checked>
-                    Groom <input type="radio" name="bridegroom" value="groom"><br>
+                    <input type="text" name="lastName"
+                        placeholder="Last Name" required><br>
+
+                    Bride <input type="radio" name="bridegroom"
+                                value="bride" checked>
+
+                    Groom <input type="radio" name="bridegroom"
+                                value="groom"><br>
 
                     <input type="submit" value="Login">
                 </form>
