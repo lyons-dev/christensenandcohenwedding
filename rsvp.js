@@ -10,6 +10,19 @@ const dietaryIds = [
 
 let plusOneAllowed = false;
 
+// Lock the RSVP form after submission
+function lockRSVP() {
+    rsvpForm.querySelectorAll('input').forEach(function(input) {
+        input.disabled = true;
+    });
+
+    // Hide the RSVP submit button
+    rsvpForm.querySelector('[type="submit"]').hidden = true;
+
+    // Display a thank-you message
+    rsvpStatus.textContent = 'Thanks for RSVPing!';
+}
+
 // Load guest information and previous RSVP
 async function loadRSVP() {
     try {
@@ -53,6 +66,10 @@ async function loadRSVP() {
 
             document.getElementById('song').value = rsvp.song;
             document.getElementById('artist').value = rsvp.artist;
+
+            // Guest has already submitted an RSVP
+            lockRSVP();
+            return;
         }
 
         updatePlusOne();
@@ -124,7 +141,14 @@ rsvpForm.addEventListener('submit', async function(event) {
 
         const result = await response.json();
 
-        rsvpStatus.textContent = result.message;
+        if (response.ok) {
+            lockRSVP();
+        } else if (response.status === 409) {
+            // Retrieve and display the previously saved RSVP
+            await loadRSVP();
+        } else {
+            rsvpStatus.textContent = result.message;
+        }
 
     } catch (error) {
         rsvpStatus.textContent = 'Could not save your RSVP.';
