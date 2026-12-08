@@ -74,6 +74,13 @@ Because the website uses a predetermined guest list, the following information c
 - Side: Bride
 - *Plus One Allowed: Yes*
 
+For a second guest, to test for functionality and whether login information is saved, you can use:
+
+- First Name: Mike
+- Last Name: Lyons
+- Side: Bride
+- *Plus One Allowed: No*
+
 6. Stopping the Application
 Press Ctrl+C in the terminal running the Node.js server.
 Stored RSVP and registry data will remain in MongoDB after the application is stopped.
