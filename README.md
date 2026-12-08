@@ -72,7 +72,7 @@ Because the website uses a predetermined guest list, the following information c
 - First Name: Gillian
 - Last Name: Lyons
 - Side: Bride
-(- Plus One Allowed: Yes)
+- *Plus One Allowed: Yes*
 
 6. Stopping the Application
 Press Ctrl+C in the terminal running the Node.js server.
