@@ -29,7 +29,7 @@ router.get('/api/rsvp', async function(req, res) {
     }
 });
 
-// Save or update an RSVP
+// Submit a one-time RSVP
 router.post('/api/rsvp', async function(req, res) {
     try {
         if (!req.session.userId) {
@@ -98,11 +98,18 @@ router.post('/api/rsvp', async function(req, res) {
             updatedAt: new Date()
         };
 
-        await rsvps.updateOne(
-            { userId: req.session.userId },
-            { $set: rsvp },
-            { upsert: true }
-        );
+        // Allow only one RSVP per guest
+        try {
+            await rsvps.insertOne(rsvp);
+        } catch (error) {
+            if (error.code === 11000) {
+                return res.status(409).json({
+                    message: 'You have already submitted your RSVP.'
+                });
+            }
+        
+            throw error;
+        }
 
         res.json({
             message: 'Your RSVP has been saved!'
