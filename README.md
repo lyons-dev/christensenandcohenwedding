@@ -77,3 +77,5 @@ Because the website uses a predetermined guest list, the following information c
 6. Stopping the Application
 Press Ctrl+C in the terminal running the Node.js server.
 Stored RSVP and registry data will remain in MongoDB after the application is stopped.
+*Note: if server is not stopped but user exits webpage after logging in, when they try to return to
+http://localhost:8080, it will automatically take them to http://localhost:8080/home.html without needing to login on device again. If server is stopped and started again, they will have to login again, although RSVP and registry data is still saved*
