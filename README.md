@@ -27,32 +27,6 @@ Download MongoDB Community Server (version 8.0 recommended):
 
 https://www.mongodb.com/try/download/community
 
-**For macOS:**
-
-Install Homebrew if it is not already installed:
-
-https://brew.sh/
-
-Then run the following commands in the terminal:
-
-```
-brew tap mongodb/brew
-brew install mongodb-community@8.0
-brew services start mongodb-community@8.0
-```
-
-If Homebrew reports outdated Xcode Command Line Tools, update them before continuing.
-
-**For Windows:**
-
-1. Download the MongoDB Community Server MSI installer.
-2. Run the installer.
-3. Select the Complete installation option.
-4. Enable the Install MongoDB as a Service option.
-5. Complete the installation.
-
-Ensure MongoDB is running before starting the application.
-
 ## 2. Install Project Dependencies
 
 Download and extract source.zip.
@@ -139,55 +113,8 @@ Because the website uses a predetermined guest list, the following information c
 - Side: Bride
 - Plus One Allowed: Yes
 
-## 6. Application Features
-
-### User Module
-
-- Guest-list authentication
-- Login and logout
-- Session management
-- Restricted access to authenticated pages
-
-### RSVP Module
-
-- Attendance confirmation
-- Plus-one selection based on invitation permissions
-- Dietary restrictions
-- Song requests
-- Updating previously submitted RSVPs
-
-### Registry Module
-
-- Viewing available wedding gifts
-- Selecting and reserving gifts
-- Preventing duplicate gift reservations
-- Persistently storing registry selections
-- Allowing multiple guests to select monetary gifts
-
-## 7. Stopping the Application
+## 6. Stopping the Application
 
 Press Ctrl+C in the terminal running the Node.js server.
 
-On macOS, MongoDB can optionally be stopped by running:
-
-```
-brew services stop mongodb-community@8.0
-```
-
 Stored RSVP and registry data will remain in MongoDB after the application is stopped.
-
-## 8. Troubleshooting
-
-If the application cannot connect to MongoDB, verify that the MongoDB service is running and listening on port 27017.
-
-If a Node.js dependency is missing, run:
-
-```
-npm ci
-```
-
-If login fails for an invited guest, verify that the database was initialized by running:
-
-```
-node seed.js
-```
